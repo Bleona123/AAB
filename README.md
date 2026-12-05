@@ -1,32 +1,25 @@
 # AAB
 
-A short description of what this project is and what it does.
-
-## Table of Contents
-
-- [About](#about)
-- [Technologies](#technologies)
-- [Getting Started](#getting-started)
-- [Usage](#usage)
-- [Project Structure](#project-structure)
-- [Contributing](#contributing)
-- [Author](#author)
-
-## About
-
-Explain the purpose of the project, for example the course or assignment it belongs to, the problem it solves, and its main features.
+A Python project created for learning Git and GitHub workflows (branches, commits, and pushes).
 
 ## Technologies
 
-- Technology 1
-- Technology 2
-- Technology 3
+- Python 3
+- Git & GitHub
 
 ## Getting Started
 
 ### Prerequisites
 
-List anything that needs to be installed first (for example Git, Node.js, PHP, or a database).
+- [Python 3](https://www.python.org/downloads/) installed
+- [Git](https://git-scm.com/) installed
+
+Check that they are installed:
+
+```bash
+python --version
+git --version
+```
 
 ### Installation
 
@@ -42,25 +35,22 @@ List anything that needs to be installed first (for example Git, Node.js, PHP, o
    cd AAB
    ```
 
-3. Install dependencies and run the project (replace with the real commands):
-
-   ```bash
-   # example
-   npm install
-   npm run dev
-   ```
-
 ## Usage
 
-Describe how to use the project, and add screenshots or examples if helpful.
+Run the test file:
+
+```bash
+python test.py
+```
+
+On some systems (macOS/Linux) use `python3` instead of `python`.
 
 ## Project Structure
 
 ```
 AAB/
-├── folder-1/    # what it contains
-├── folder-2/    # what it contains
-└── README.md
+├── test.py      # Python test script
+└── README.md    # Project documentation
 ```
 
 ## Contributing
